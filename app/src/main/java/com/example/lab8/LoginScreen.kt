@@ -41,7 +41,6 @@ fun LoginScreen(navController: NavController) {
         contentAlignment = Alignment.Center
     ) {
 
-        // 🔥 Ảnh nền
         Image(
             painter = painterResource(id = R.drawable.bg),
             contentDescription = null,
@@ -49,14 +48,12 @@ fun LoginScreen(navController: NavController) {
             contentScale = ContentScale.Crop
         )
 
-        // 🔥 Lớp phủ tối (giúp dễ nhìn chữ)
         Box(
             modifier = Modifier
                 .fillMaxSize()
 
         )
 
-        // 🔥 Animation login
         AnimatedVisibility(
             visible = visible,
             enter = fadeIn() + slideInVertically(initialOffsetY = { it / 2 })
